@@ -1,0 +1,14 @@
+# Colours and fonts for the whole app
+[theme]
+base = "light"
+primaryColor = "#2F5DA8"
+backgroundColor = "#F2F5FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#14213D"
+borderColor = "#C9D5E8"
+baseRadius = "small"
+font = "Figtree:https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap"
+headingFont = "'Zilla Slab':https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&display=swap"
+
+[client]
+toolbarMode = "minimal"

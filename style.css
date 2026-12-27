@@ -1,0 +1,62 @@
+/* Page width and the menu bar */
+.block-container { padding-top: 3.75rem; padding-bottom: 0; max-width: 1140px; }
+[data-testid="stHeader"] { background: #FFFFFF; border-bottom: 1px solid #C9D5E8; }
+
+/* Dark areas. The shadow stretches the colour to both edges of the screen. */
+.st-key-hero, .band, .footer {
+  background: #14213D; color: #FFFFFF;
+  box-shadow: 0 0 0 100vmax #14213D; clip-path: inset(1px -100vmax);
+}
+
+/* Home page: top area */
+.st-key-hero { padding: 4rem 0 4.5rem; margin-bottom: 2.5rem; }
+.st-key-hero h1 {
+  color: #FFFFFF; font-family: "Zilla Slab", Georgia, serif; font-weight: 600;
+  font-size: clamp(2.3rem, 5vw, 3.7rem); line-height: 1.06; margin: 0 0 1.1rem; padding: 0;
+}
+.st-key-hero .stHtml > p { color: #DCE5F4; font-size: 1.15rem; line-height: 1.6; max-width: 46ch; margin: 0 0 .6rem; }
+.st-key-hero_links a {
+  background: #FFFFFF; border: 2px solid #FFFFFF; border-radius: 4px; padding: .6rem 1.2rem;
+}
+.stMain .st-key-hero_links [data-testid="stPageLink"] a p { color: #14213D; font-weight: 600; }
+.st-key-hero_links > div:last-child a { background: transparent; border-color: #8FA3C6; }
+.stMain .st-key-hero_links > div:last-child [data-testid="stPageLink"] a p { color: #FFFFFF; }
+.st-key-hero_links a:hover { border-color: #E58A98; }
+.st-key-hero_links a:focus-visible { outline: 3px solid #E58A98; outline-offset: 2px; }
+.hero-card { transform: rotate(2deg); padding: .5rem; }
+.hero-card .card { font-size: .88rem; padding-top: 1.4rem; padding-bottom: 1.4rem; }
+
+/* Home page: steps and grades */
+.step h3 { font-family: "Zilla Slab", Georgia, serif; font-size: 1.35rem; margin: 0 0 .4rem; padding: 0; }
+.step p { color: #46546E; line-height: 1.6; margin: 0 0 1.5rem; }
+.grades { list-style: none; margin: 1rem 0; padding: 0; }
+.grades li { display: flex; align-items: center; gap: 1.5rem; border-bottom: 1px solid #BCD0EC; padding: .45rem 0; margin: 0; }
+.grades b { color: #C8102E; font-family: Caveat, "Segoe Print", cursive; font-size: 2rem; line-height: 1; width: 2rem; }
+
+/* Heading band on the other pages */
+.band { padding: 2.2rem 0 2.3rem; margin-bottom: 1rem; }
+.band p { margin: 0; color: #C9D5E8; }
+.band h1 {
+  color: #FFFFFF; font-family: "Zilla Slab", Georgia, serif; font-weight: 600;
+  font-size: clamp(1.9rem, 4.5vw, 3rem); line-height: 1.12; margin: .4rem 0 .7rem; padding: 0;
+}
+.band .detail { color: #FFFFFF; }
+
+/* List of students who need help */
+.support { border-top: 1px solid #C9D5E8; padding: .7rem 0; }
+.support b { display: block; }
+.support span { color: #46546E; }
+
+/* Footer */
+.footer {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+  gap: 1rem 2rem; margin-top: 3.5rem; padding: 2rem 0;
+}
+.footer p { margin: .2rem 0 0; color: #C9D5E8; }
+.footer a { color: #FFFFFF; text-decoration: underline; }
+/* Let the footer colour continue to the bottom of the screen */
+.footer { clip-path: inset(0 -100vmax -100vmax); }
+
+/* Links inside the pages, such as "See results" */
+.stMain [data-testid="stPageLink"] a p { color: #2F5DA8; font-weight: 600; text-decoration: underline; }
+.stMain .st-key-hero_links [data-testid="stPageLink"] a p { text-decoration: none; }

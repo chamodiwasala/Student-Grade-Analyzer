@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="40" viewBox="0 0 250 40">
+  <ellipse cx="21" cy="20" rx="17" ry="15.5" fill="none" stroke="#C8102E" stroke-width="3" transform="rotate(-12 21 20)"/>
+  <path d="M14 28 L22 11 L27 28 M16.5 22.5 L26 21.5" fill="none" stroke="#C8102E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="50" y="27" font-family="Georgia, serif" font-size="21" font-weight="700" fill="#14213D">Grade Analyzer</text>
+</svg>
